@@ -79,7 +79,7 @@ Building practical **AI-powered applications, LLM integrations, automated pipeli
 | **[TrabalhosIA2Sem](https://github.com/emanuel-batista/TrabalhosIA2Sem)** | Applied AI & NLP suite featuring `Word2Vec` vs. `GloVe` similarity analysis, RSS sentiment API (`MultinomialNB`), and a Dockerized **FastAPI + Tesseract OCR-API** with CER/WER benchmarks. | `Python`, `scikit-learn`, `Gensim`, `FastAPI`, `Docker` |
 | **[EventPlus](https://github.com/emanuel-batista/EventPlus)** | Distributed event management platform built with 3 containerized microservices (`api-pessoas`, `api-eventos`, `api-credenciamento`) communicating over HTTP on a shared Docker network. | `Python`, `FastAPI`, `PostgreSQL`, `MongoDB`, `Docker Compose` |
 | **[FisioPlus](https://github.com/emanuel-batista/FisioPlus)** | Gamified real-time biomechanics challenge combining **MediaPipe `PoseLandmarker`**, custom HSV optical marker tracking, **Node.js WebSocket** remote admin panel, and unit tests. | `JavaScript`, `MediaPipe`, `Canvas 2D`, `WebSockets`, `Node.js` |
-| **[FecLocWebsite](https://github.com/emanuel-batista/FecLocWebsite)** ([Live](https://uniloc.vercel.app)) | Production-deployed campus event gamification platform with Google Maps integration, QR Code scanning/generation, admin panel, and real-time Firestore leaderboard. | `React`, `MUI`, `Firebase`, `Vercel Serverless` |
+| **[tcc (Araraquara GTFS)](https://github.com/emanuel-batista/tcc)** | End-to-end urban mobility data pipeline building an open **GTFS** feed (166 routes, 914 geocoded stops) with automated scraping, DQA normalization, **OpenTripPlanner** (`GraphQL`/REST), and a multimodal mobile app. | `Python`, `n8n`, `Docker`, `OpenTripPlanner`, `React Native` |
 
 ---
 
